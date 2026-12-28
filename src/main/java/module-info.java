@@ -1,4 +1,4 @@
-module com.sukilist.sukilistpersonalanimewatchlist {
+module com.sukilist.watchlist {
     requires javafx.controls;
     requires javafx.fxml;
     requires javafx.web;
@@ -9,6 +9,6 @@ module com.sukilist.sukilistpersonalanimewatchlist {
     requires org.kordamp.ikonli.javafx;
     requires eu.hansolo.tilesfx;
 
-    opens com.sukilist.sukilistpersonalanimewatchlist to javafx.fxml;
-    exports com.sukilist.sukilistpersonalanimewatchlist;
+    opens com.sukilist.watchlist to javafx.fxml;
+    exports com.sukilist.watchlist;
 }

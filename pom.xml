@@ -113,7 +113,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                com.sukilist.sukilistpersonalanimewatchlist/com.sukilist.sukilistpersonalanimewatchlist.HelloApplication
+                                com.sukilist.sukilistpersonalanimewatchlist/com.sukilist.watchlist.SukiApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
