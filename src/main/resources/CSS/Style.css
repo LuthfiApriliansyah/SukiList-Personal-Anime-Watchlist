@@ -1,0 +1,19 @@
+.root {
+    -fx-font-family: "Inter";
+    -fx-text-fill: "white";
+}
+
+
+.sideBar {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-family: "Inter";
+    -fx-font-size: 16px;
+    -fx-pref-width: 200px;
+    -fx-pref-height: 50px;
+    -fx-alignment:"CENTER_LEFT";
+}
+
+.sideBar:hover {
+    -fx-background-color: #171717;
+}
