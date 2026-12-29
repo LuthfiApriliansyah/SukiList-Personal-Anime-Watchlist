@@ -1,17 +1,16 @@
-package com.sukilist.watchlist;
+package com.sukilist.watchlist.controller;
 
 import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.control.Alert;
-import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.layout.AnchorPane;
 import javafx.scene.layout.BorderPane;
 
 import java.io.IOException;
 
-public class HelloController {
+public class MainController {
 
     @FXML
     private BorderPane root;
@@ -41,7 +40,7 @@ public class HelloController {
     private void loadPage(String fxml) throws IOException {
 
         FXMLLoader loader = new FXMLLoader(
-                getClass().getResource(fxml)
+                getClass().getResource("/com/sukilist/watchlist/view/"+fxml)
         );
 
         AnchorPane page = loader.load();

@@ -13,7 +13,7 @@ import java.net.URL;
 public class SukiApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(SukiApplication.class.getResource("main-view.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(SukiApplication.class.getResource("/com/sukilist/watchlist/view/main-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 320, 240);
         URL resource = getClass().getResource("/CSS/Style.css");
         assert resource != null;

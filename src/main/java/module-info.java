@@ -11,4 +11,6 @@ module com.sukilist.watchlist {
 
     opens com.sukilist.watchlist to javafx.fxml;
     exports com.sukilist.watchlist;
+    exports com.sukilist.watchlist.controller;
+    opens com.sukilist.watchlist.controller to javafx.fxml;
 }
